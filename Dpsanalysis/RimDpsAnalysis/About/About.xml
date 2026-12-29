@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Rim DPS Analysis</name>
+    <author>RimDpsAnalysis contributors</author>
+    <modVersion>0.8.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <packageId>rimdpsanalysis.overlay</packageId>
+    <loadBefore />
+    <loadAfter>
+        <li>brrainz.harmony</li>
+    </loadAfter>
+    <description>
+[h1][b]Rim DPS Analysis[/b][/h1]
+
+在游戏地图中读取已征召的己方小人和己方防御炮台，按光标周围每个格子计算集火理论 DPS 与考虑命中率、护甲的期望 DPS。
+
+在模组设置中选择“最强敌人”，可以查看同一个敌人站在各格时受到的集火伤害。选择“逐格小人”，可以查看格内实际小人的受伤估算。空格按 0% 护甲、100% 承伤估算。
+
+地图右下角的 DPS 显示按钮可以开关网格。模组设置中的“显示半径”默认 8 格，可用滑条选择 1–64 格，直接输入更大的半径，或勾选“不限半径（整张地图）”。全图扫描从光标格开始，逐格向外计算，完成一轮需要较长时间。
+
+光标格说明框显示当前模式、目标、护甲与每位攻击者的贡献。切换目标模式后重新计算，常规刷新保留旧数值，直到该格的新结果完成。
+    </description>
+</ModMetaData>

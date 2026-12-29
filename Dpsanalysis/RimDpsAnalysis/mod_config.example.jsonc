@@ -1,0 +1,62 @@
+{
+  "config_version": 2,
+  "mod_name": "RimDpsAnalysis",
+  "game_version": "1.7",
+  "existing_project_mode": true,
+  "isolated_desktop": false,
+  "project_paths": {
+    "reference_docs": "参考文档",
+    "planning_docs": "策划案"
+  },
+  "rimworld_dir": "D:/SteamLibrary/steamapps/common/RimWorld",
+  "mods_config_path": "C:/Users/YOUR_USERNAME/AppData/LocalLow/Ludeon Studios/RimWorld by Ludeon Studios/Config/ModsConfig.xml",
+  "workshop_paths": [
+    "D:/SteamLibrary/steamapps/workshop/content/294100"
+  ],
+  "csproj_paths": [
+    "source/RimDpsAnalysis/RimDpsAnalysis.csproj"
+  ],
+  "sync_items": [
+    "1.7/Assemblies",
+    "1.7/Defs",
+    "1.7/Patches",
+    "Languages",
+    "About",
+    "LoadFolders.xml",
+    "LICENSE",
+    "README.md"
+  ],
+  "sync_source": false,
+  "protected_files_regex": "^(PublishedFileId[.]txt)$",
+  "pull_ignore_folders": [
+    "Textures",
+    "Sounds",
+    "News",
+    ".git",
+    ".vs",
+    "obj",
+    "bin"
+  ],
+  "ilspycmd_path": "Ilspy/ilspycmd.exe",
+  "log_keywords": [
+    "RimDpsAnalysis"
+  ],
+  "min_active_mods": [
+    "brrainz.harmony",
+    "ludeon.rimworld",
+    "ludeon.rimworld.biotech",
+    "brrainz.cameraplus",
+    "rimdpsanalysis.overlay",
+    "trigger.logsyncmod"
+  ],
+  "timeouts": {
+    "steam_launch_detect": 120,
+    "max_wait": 600,
+    "existing_game_exit": 600,
+    "post_exit_delay": 10
+  },
+  "retention": {
+    "max_log_files": 10,
+    "max_auto_test_runs": 10
+  }
+}
